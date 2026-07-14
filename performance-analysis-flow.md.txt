@@ -1,0 +1,40 @@
+# Performance Analysis Flow
+
+This diagram represents the flow of the performance analysis process for renewable energy assets. It outlines the key steps involved in acquiring, preprocessing, analyzing, modeling, optimizing, and reporting on operational data to drive performance improvements.
+
+## Flow Diagram
+
+```mermaid
+graph TD
+    A[Data Acquisition] --> B[Data Preprocessing]
+    B --> C[Exploratory Data Analysis]
+    C --> D[Feature Engineering]
+    D --> E[Statistical Modeling]
+    E --> F[Performance Optimization]
+    F --> G[Reporting and Visualization]
+    G --> H[Collaboration and Implementation]
+    H --> I[Continuous Improvement]
+    I --> A
+```
+
+## Flow Steps
+
+1. **Data Acquisition**: Collect and integrate relevant data from various sources such as SCADA systems, historian databases, and production logs.
+
+2. **Data Preprocessing**: Clean, filter, and preprocess the collected data to ensure quality and consistency for analysis.
+
+3. **Exploratory Data Analysis**: Conduct initial data exploration to identify patterns, trends, and anomalies in asset performance.
+
+4. **Feature Engineering**: Create relevant features and derived variables based on domain knowledge and data exploration to capture meaningful information.
+
+5. **Statistical Modeling**: Develop statistical models using appropriate techniques and algorithms to uncover relationships and insights.
+
+6. **Performance Optimization**: Identify improvement opportunities based on the analysis and modeling results, and provide recommendations to optimize asset performance.
+
+7. **Reporting and Visualization**: Create dashboards, KPIs, and reports to effectively communicate findings and insights to stakeholders.
+
+8. **Collaboration and Implementation**: Collaborate with engineering, operations, and data teams to discuss findings, develop action plans, and implement performance improvements.
+
+9. **Continuous Improvement**: Monitor the impact of implemented changes, refine the analysis and models, and continuously track and optimize performance.
+
+This flow represents an iterative process where insights from continuous improvement feed back into data acquisition and preprocessing, enabling ongoing refinement and optimization of renewable energy asset performance.
